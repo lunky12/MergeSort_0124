@@ -48,3 +48,8 @@ void mergeSort(int low, int high)
     // step 3 (rekursif)
     mergeSort(low, mid);       // step 3.a
     mergeSort(mid + 1, high);  // step 3.b
+
+    // step 4 (merge)
+    int i = low;
+    int j = mid + 1;
+    int k = low;
